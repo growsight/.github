@@ -22,4 +22,4 @@ This organization hosts Growsight's open-source work on:
 - **AI search (AEO / GEO)**: how brands and pages show up in answers from ChatGPT, Claude, Perplexity and Google AI Overviews
 - **Growth data**: connectors and schemas for analytics, ads and CRM data, plus agent tools (MCP servers, CLIs) that work with it
 
-Growsight is built by [Celados](https://celados.com) · contact [hello@celados.com](mailto:hello@celados.com)
+Contact: [hello@growsight.ai](mailto:hello@growsight.ai)
